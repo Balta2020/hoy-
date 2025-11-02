@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1, EVENTO 1
+http://190.92.10.66:4000/play/a001/index.m3u8
+#EXTINF:-1, EVENTO 2
+https://a49.azplay19.me/hls/streama243211/index.m3u8?cst=b057a9effd48ad7134321ce9682b6edc
+#EXTINF:-1, EVENTO 3
+https://51a1.crackstreamslivehd.com/espn/tracks-v1a1/mono.m3u8?ip=201.220.137.225&token=6a20f2714abb54616a25fb2366a93e92eed9ba37-48-1762155478-1762101478
